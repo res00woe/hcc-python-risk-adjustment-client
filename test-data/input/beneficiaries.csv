@@ -1,0 +1,21 @@
+# MBR001,F,10/14/1958,CNA,0,0,"E0821,E0865,F323"
+# MBR002,M,6/30/1956,CNA,0,0,"C50312,E1152,F0150,I70409"
+•	ID – unique identifier, string or numeric (will programmatically be converted to a string for consistency)
+•	SEX – character value coded 'M' for male and 'F' for female
+•	DOB – string value in format specified in mm/dd/yyyy
+•	MODEL - indicator variable for Medicaid enrollment (in the payment year)
+•	      - 'NE', 'SNP', 'CNA', 'CND', 'PBA', 'PBD', 'FBA', 'FBD', 'INT'
+•	        coef_col = "COMMUNITY_NA" if bene_demo.model == "CNA" else "COMMUNITY_ND" if bene_demo.model == "CND" else
+•	            "COMMUNITY_PBA" if bene_demo.model == "PBA" else "COMMUNITY_PBD" if bene_demo.model == "PBD" else
+•	                "COMMUNITY_FBA" if bene_demo.model == "FBA" else "COMMUNITY_FBD" if bene_demo.model == "FBD" else
+•	                    "INSTITUTIONAL" if bene_demo.model == "INT" else
+•	                        "NE" if bene_demo.model == "NE" else "NE_SNP" if bene_demo.model == "SNP" else None
+•	OREC – integer value coded as 0 (old age or OASI), 1 (disability or DIB), 2 (ESRD), or 3 (both DIB and ESRD)
+•	MCAID -
+•	LTIMCAID – indicator variable for Medicaid enrollment (in the payment year)
+•	NEMCAID – indicator variable for Medicaid enrollment (in the payment year) for New Enrollees
+# ID:
+# SEX: M|F, 1|2
+# DOB: mm/dd/yyyy
+
+ID,SEX,DOB,MODEL,OREC,ESRD,NEMCAID,ICD10

@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5911a4c6-a95a-4d1f-8b01-12498f595df0" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/hcc-python-risk-adjustment-client.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/delete_complete_task.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/download_task.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/purge_queue.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/query_queue.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/revoke_task.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/signup_signin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/submit_enqueue_task.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/submit_job_cmshcc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/submit_job_esrd.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/submit_job_hhshcc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/submit_job_rxhcc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/submit_schedule_task.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/submit_task._cmshcc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/submit_task._esrd.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/submit_task._rxhcc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/submit_task_hhshcc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/test_client_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/transform_client_cmshcc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-clients/transform_client_hhshcc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/download/ESRD_v24_2026_Final_sample_esrd_input_csv.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/CMS_HCC_v28_2026_Final.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/CMS_HCC_v28_2027_Initial - Error.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/CMS_HCC_v28_2027_Initial_sample_cmshcc_input_csv.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/ESRD_v24_2026_Final_sample_esrd_input.csv.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/ESRD_v24_2026_Final_sample_esrd_input_csv.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/HHS_HCC_2025_hyun.stephan@gmail.com.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/HHS_HCC_2026_hyun.stephan@gmail.com.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/HHS_HCC_v08_2026_sample_hhshcc_input_csv.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/beneficiaries.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/beneficiary_adult_hhshcc_2025.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/beneficiary_adult_hhshcc_2026.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/beneficiary_child_hhshcc_2025.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/beneficiary_child_hhshcc_2026.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/beneficiary_hhshcc_2025.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/beneficiary_hhshcc_2026.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/beneficiary_infant_hhshcc_2025.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/beneficiary_infant_hhshcc_2026.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/rxhcc_non_pace_mapd_2027i_beneficiaries.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/rxhcc_non_pace_mapd_pdp_2026_beneficiaries.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/rxhcc_non_pace_pdp_2027i_beneficiaries.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/rxhcc_pace_mapd_pdp_2026_beneficiaries.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-data/input/rxhcc_pace_mapd_pdp_2027i_beneficiaries.csv" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3Mc6oqsTUApaiyMzCNXvOEieTsh" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.delete_complete_task.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.download_task.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.purge_queue.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.query_queue.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.submit_enqueue_task.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.submit_job_cmshcc.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.submit_job_esrd.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.submit_job_hhshcc.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.submit_job_rxhcc.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.submit_task._cmshcc.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.submit_task._esrd.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.submit_task._rxhcc.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.submit_task_hhshcc.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.transform_client.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.transform_client_cmshcc (1).executor&quot;: &quot;Debug&quot;,
+    &quot;Python.transform_client_cmshcc.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.transform_client_hhshcc.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Python_Projects/hcc-python-risk-adjustment-client/test-data/input&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Python_Projects\hcc-python-risk-adjustment-client\test-data\input" />
+      <recent name="D:\Python_Projects\hcc-python-risk-adjustment-client\test-data\download" />
+      <recent name="D:\Python_Projects\hcc-python-risk-adjustment-client\test-clients" />
+      <recent name="D:\Python_Projects\hcc-python-risk-adjustment-client\test_data" />
+      <recent name="D:\Python_Projects\hcc-python-risk-adjustment-client" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.purge_queue">
+    <configuration name="purge_queue" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="hcc-python-risk-adjustment-client" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/test-clients" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/test-clients/purge_queue.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="query_queue" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="hcc-python-risk-adjustment-client" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/test-clients" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/test-clients/query_queue.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="submit_task._esrd" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="hcc-python-risk-adjustment-client" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/test-clients" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/test-clients/submit_task._esrd.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="submit_task._rxhcc" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="hcc-python-risk-adjustment-client" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/test-clients" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/test-clients/submit_task._rxhcc.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="submit_task_hhshcc" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="hcc-python-risk-adjustment-client" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/test-clients" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/test-clients/submit_task_hhshcc.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.purge_queue" />
+        <item itemvalue="Python.submit_task._rxhcc" />
+        <item itemvalue="Python.query_queue" />
+        <item itemvalue="Python.submit_task_hhshcc" />
+        <item itemvalue="Python.submit_task._esrd" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-fc1d50d2d915-aa17d162503b-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-243.24978.54" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5911a4c6-a95a-4d1f-8b01-12498f595df0" name="Changes" comment="" />
+      <created>1795637686177</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795637686177</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/test-clients/delete_complete_task.py</url>
+          <line>112</line>
+          <option name="timeStamp" value="12" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/test-clients/download_task.py</url>
+          <line>140</line>
+          <option name="timeStamp" value="17" />
+        </line-breakpoint>
+      </breakpoints>
+      <default-breakpoints>
+        <breakpoint type="python-exception">
+          <properties notifyOnTerminate="true" exception="BaseException">
+            <option name="notifyOnTerminate" value="true" />
+          </properties>
+        </breakpoint>
+      </default-breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
