@@ -1,0 +1,154 @@
+{
+    "MSJACOBS": {
+        "demographics": [
+            {
+                "variable": "F85_89",
+                "description": "Female 85-89",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 0.629
+            },
+            {
+                "variable": "FBDual_Female_Aged",
+                "description": "Full Benefit Dual Female Aged",
+                "title": "Demographic Add-on Factor",
+                "value": 0.06
+            },
+            {
+                "variable": "LTI_Aged",
+                "description": "Institutional/Aged",
+                "title": "Demographic Add-on Factor",
+                "value": 0.02
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HCC18",
+                "description": "Diabetes with Chronic Complications",
+                "title": "HCC Score",
+                "value": 0.084
+            },
+            {
+                "variable": "HCC111",
+                "description": "Chronic Obstructive Pulmonary Disease",
+                "title": "HCC Score",
+                "value": 0.058
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 0.709
+            },
+            {
+                "variable": "CAPTURED_CCS",
+                "title": "Captured CCs",
+                "value": "18, 111"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured ESRD (after applying HCC Hierarchies)",
+                "value": "18, 111"
+            },
+            {
+                "variable": "DISEASE_RELATIVE_FACTOR",
+                "title": "Disease Relative Factor",
+                "value": 0.142
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 0.851
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for 2027 ESRD model for Non-PACE Dialysis",
+                "value": 1.072
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 0.794
+            }
+        ]
+    },
+    "MRSHUMAN": {
+        "demographics": [
+            {
+                "variable": "M70_74",
+                "description": "Male 70-74",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 0.358
+            },
+            {
+                "variable": "PBD_GE65_flag",
+                "description": "Partial Benefit Dual/Aged",
+                "title": "Graft Duration",
+                "value": 0.162
+            },
+            {
+                "variable": "GE65_DUR10PL_ND_PBD",
+                "description": "Aged/with duration since transplant of 10 months or more/NonDual and Partial Benefit Dual",
+                "title": "Graft Duration",
+                "value": 0.905
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HCC19",
+                "description": "Diabetes without Complication",
+                "title": "HCC Score",
+                "value": 0.073
+            },
+            {
+                "variable": "HCC40",
+                "description": "Rheumatoid Arthritis and Inflammatory Connective Tissue Disease",
+                "title": "HCC Score",
+                "value": 0.414
+            },
+            {
+                "variable": "HCC111",
+                "description": "Chronic Obstructive Pulmonary Disease",
+                "title": "HCC Score",
+                "value": 0.291
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 1.425
+            },
+            {
+                "variable": "CAPTURED_CCS",
+                "title": "Captured CCs",
+                "value": "19, 40, 111"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured ESRD (after applying HCC Hierarchies)",
+                "value": "19, 40, 111"
+            },
+            {
+                "variable": "DISEASE_RELATIVE_FACTOR",
+                "title": "Disease Relative Factor",
+                "value": 0.778
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 2.203
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for 2027 ESRD model for Non-PACE Functional Graft",
+                "value": 1.119
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 1.969
+            }
+        ]
+    }
+}

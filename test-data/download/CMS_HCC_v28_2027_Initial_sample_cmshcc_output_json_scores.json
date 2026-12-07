@@ -1,0 +1,1100 @@
+{
+    "MBR001": {
+        "demographics": [
+            {
+                "variable": "F65_69",
+                "description": "Female 65-69",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 0.33
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HCC37",
+                "description": "Diabetes with Chronic Complications",
+                "title": "HCC Score",
+                "value": 0.166
+            },
+            {
+                "variable": "HCC152",
+                "description": "Psychosis, Except Schizophrenia",
+                "title": "HCC Score",
+                "value": 0.484
+            }
+        ],
+        "hcc_counts": [
+            {
+                "variable": "D2",
+                "description": "2 payment HCCs",
+                "title": "Payment HCC Counts Factor",
+                "value": 0.0
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 0.33
+            },
+            {
+                "variable": "CAPTURED_HCCS",
+                "title": "Captured CCs",
+                "value": "37, 38, 152"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "37, 152"
+            },
+            {
+                "variable": "DISEASE_RELATIVE_FACTOR",
+                "title": "Disease Relative Factor",
+                "value": 0.65
+            },
+            {
+                "variable": "HCC_COUNTS",
+                "title": "HCC Counts",
+                "value": 2
+            },
+            {
+                "variable": "HCC_COUNT_FACTOR",
+                "title": "HCC Count Factor",
+                "value": 0.0
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 0.98
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 0.908
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 0.854
+            }
+        ]
+    },
+    "MBR001A": {
+        "demographics": [
+            {
+                "variable": "F55_59",
+                "description": "Female 55-59",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 0.421
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 0.421
+            },
+            {
+                "variable": "CAPTURED_HCCS",
+                "title": "Captured CCs",
+                "value": ""
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": ""
+            },
+            {
+                "variable": "DISEASE_RELATIVE_FACTOR",
+                "title": "Disease Relative Factor",
+                "value": 0.0
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 0.421
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 0.39
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 0.367
+            }
+        ]
+    },
+    "MBR002": {
+        "demographics": [
+            {
+                "variable": "M70_74",
+                "description": "Male 70-74",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 0.396
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HCC23",
+                "description": "Prostate, Breast, and Other Cancers and Tumors",
+                "title": "HCC Score",
+                "value": 0.186
+            },
+            {
+                "variable": "HCC37",
+                "description": "Diabetes with Chronic Complications",
+                "title": "HCC Score",
+                "value": 0.166
+            },
+            {
+                "variable": "HCC127",
+                "description": "Dementia, Mild or Unspecified",
+                "title": "HCC Score",
+                "value": 0.341
+            },
+            {
+                "variable": "HCC263",
+                "description": "Atherosclerosis of Arteries of the Extremities with Ulceration or Gangrene",
+                "title": "HCC Score",
+                "value": 1.118
+            }
+        ],
+        "hcc_counts": [
+            {
+                "variable": "D4",
+                "description": "4 payment HCCs",
+                "title": "Payment HCC Counts Factor",
+                "value": 0.0
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 0.396
+            },
+            {
+                "variable": "CAPTURED_HCCS",
+                "title": "Captured CCs",
+                "value": "23, 37, 127, 263"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "23, 37, 127, 263"
+            },
+            {
+                "variable": "DISEASE_RELATIVE_FACTOR",
+                "title": "Disease Relative Factor",
+                "value": 1.811
+            },
+            {
+                "variable": "HCC_COUNTS",
+                "title": "HCC Counts",
+                "value": 4
+            },
+            {
+                "variable": "HCC_COUNT_FACTOR",
+                "title": "HCC Count Factor",
+                "value": 0.0
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 2.207
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 2.045
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 1.924
+            }
+        ]
+    },
+    "MBR003": {
+        "demographics": [
+            {
+                "variable": "M65_69",
+                "description": "Male 65-69",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 0.375
+            },
+            {
+                "variable": "OriginallyDisabled_Male",
+                "description": "Originally Disabled Male",
+                "title": "Demographic Add-on Factor",
+                "value": 0.075
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HCC37",
+                "description": "Diabetes with Chronic Complications",
+                "title": "HCC Score",
+                "value": 0.166
+            },
+            {
+                "variable": "HCC155",
+                "description": "Major Depression, Moderate or Severe, without Psychosis",
+                "title": "HCC Score",
+                "value": 0.269
+            },
+            {
+                "variable": "HCC211",
+                "description": "Respirator Dependence/Tracheostomy Status/Complications",
+                "title": "HCC Score",
+                "value": 1.022
+            },
+            {
+                "variable": "HCC226",
+                "description": "Heart Failure, Except End Stage and Acute",
+                "title": "HCC Score",
+                "value": 0.311
+            },
+            {
+                "variable": "HCC263",
+                "description": "Atherosclerosis of Arteries of the Extremities with Ulceration or Gangrene",
+                "title": "HCC Score",
+                "value": 1.007
+            },
+            {
+                "variable": "DIABETES_HF_V28",
+                "description": "Diabetes*Heart Failure",
+                "title": "Diseases Interactions",
+                "value": 0.164
+            }
+        ],
+        "hcc_counts": [
+            {
+                "variable": "D5",
+                "description": "5 payment HCCs",
+                "title": "Payment HCC Counts Factor",
+                "value": 0.016
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 0.45
+            },
+            {
+                "variable": "CAPTURED_HCCS",
+                "title": "Captured CCs",
+                "value": "37, 155, 211, 226, 227, 263"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "37, 155, 211, 226, 263"
+            },
+            {
+                "variable": "DISEASE_RELATIVE_FACTOR",
+                "title": "Disease Relative Factor",
+                "value": 2.939
+            },
+            {
+                "variable": "HCC_COUNTS",
+                "title": "HCC Counts",
+                "value": 5
+            },
+            {
+                "variable": "HCC_COUNT_FACTOR",
+                "title": "HCC Count Factor",
+                "value": 0.016
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 3.405
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 3.156
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 2.97
+            }
+        ]
+    },
+    "MBR003INSA": {
+        "demographics": [
+            {
+                "variable": "M70_74",
+                "description": "Male 70-74",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 1.224
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HCC37",
+                "description": "Diabetes with Chronic Complications",
+                "title": "HCC Score",
+                "value": 0.28
+            },
+            {
+                "variable": "HCC155",
+                "description": "Major Depression, Moderate or Severe, without Psychosis",
+                "title": "HCC Score",
+                "value": 0.199
+            },
+            {
+                "variable": "HCC211",
+                "description": "Respirator Dependence/Tracheostomy Status/Complications",
+                "title": "HCC Score",
+                "value": 1.57
+            },
+            {
+                "variable": "HCC226",
+                "description": "Heart Failure, Except End Stage and Acute",
+                "title": "HCC Score",
+                "value": 0.217
+            },
+            {
+                "variable": "HCC263",
+                "description": "Atherosclerosis of Arteries of the Extremities with Ulceration or Gangrene",
+                "title": "HCC Score",
+                "value": 0.696
+            },
+            {
+                "variable": "DIABETES_HF_V28",
+                "description": "Diabetes*Heart Failure",
+                "title": "Diseases Interactions",
+                "value": 0.209
+            }
+        ],
+        "hcc_counts": [
+            {
+                "variable": "D5",
+                "description": "5 payment HCCs",
+                "title": "Payment HCC Counts Factor",
+                "value": 0.0
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 1.224
+            },
+            {
+                "variable": "CAPTURED_HCCS",
+                "title": "Captured CCs",
+                "value": "37, 155, 211, 226, 227, 263"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "37, 155, 211, 226, 263"
+            },
+            {
+                "variable": "DISEASE_RELATIVE_FACTOR",
+                "title": "Disease Relative Factor",
+                "value": 3.171
+            },
+            {
+                "variable": "HCC_COUNTS",
+                "title": "HCC Counts",
+                "value": 5
+            },
+            {
+                "variable": "HCC_COUNT_FACTOR",
+                "title": "HCC Count Factor",
+                "value": 0.0
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 4.395
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 4.073
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 3.833
+            }
+        ]
+    },
+    "MBR003INSB": {
+        "demographics": [
+            {
+                "variable": "M70_74",
+                "description": "Male 70-74",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 1.224
+            },
+            {
+                "variable": "LTIMCAID",
+                "description": "LTI Medicaid months",
+                "title": "Demographic Add-on Factor",
+                "value": 0.13
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HCC37",
+                "description": "Diabetes with Chronic Complications",
+                "title": "HCC Score",
+                "value": 0.28
+            },
+            {
+                "variable": "HCC155",
+                "description": "Major Depression, Moderate or Severe, without Psychosis",
+                "title": "HCC Score",
+                "value": 0.199
+            },
+            {
+                "variable": "HCC211",
+                "description": "Respirator Dependence/Tracheostomy Status/Complications",
+                "title": "HCC Score",
+                "value": 1.57
+            },
+            {
+                "variable": "HCC226",
+                "description": "Heart Failure, Except End Stage and Acute",
+                "title": "HCC Score",
+                "value": 0.217
+            },
+            {
+                "variable": "HCC263",
+                "description": "Atherosclerosis of Arteries of the Extremities with Ulceration or Gangrene",
+                "title": "HCC Score",
+                "value": 0.696
+            },
+            {
+                "variable": "DIABETES_HF_V28",
+                "description": "Diabetes*Heart Failure",
+                "title": "Diseases Interactions",
+                "value": 0.209
+            }
+        ],
+        "hcc_counts": [
+            {
+                "variable": "D5",
+                "description": "5 payment HCCs",
+                "title": "Payment HCC Counts Factor",
+                "value": 0.0
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 1.354
+            },
+            {
+                "variable": "CAPTURED_HCCS",
+                "title": "Captured CCs",
+                "value": "37, 155, 211, 226, 227, 263"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "37, 155, 211, 226, 263"
+            },
+            {
+                "variable": "DISEASE_RELATIVE_FACTOR",
+                "title": "Disease Relative Factor",
+                "value": 3.171
+            },
+            {
+                "variable": "HCC_COUNTS",
+                "title": "HCC Counts",
+                "value": 5
+            },
+            {
+                "variable": "HCC_COUNT_FACTOR",
+                "title": "HCC Count Factor",
+                "value": 0.0
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 4.525
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 4.194
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 3.947
+            }
+        ]
+    },
+    "MBR003INSC": {
+        "demographics": [
+            {
+                "variable": "M70_74",
+                "description": "Male 70-74",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 1.224
+            },
+            {
+                "variable": "ORIGDIS",
+                "description": "Originally Disabled",
+                "title": "Demographic Add-on Factor",
+                "value": 0.0
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HCC37",
+                "description": "Diabetes with Chronic Complications",
+                "title": "HCC Score",
+                "value": 0.28
+            },
+            {
+                "variable": "HCC155",
+                "description": "Major Depression, Moderate or Severe, without Psychosis",
+                "title": "HCC Score",
+                "value": 0.199
+            },
+            {
+                "variable": "HCC211",
+                "description": "Respirator Dependence/Tracheostomy Status/Complications",
+                "title": "HCC Score",
+                "value": 1.57
+            },
+            {
+                "variable": "HCC226",
+                "description": "Heart Failure, Except End Stage and Acute",
+                "title": "HCC Score",
+                "value": 0.217
+            },
+            {
+                "variable": "HCC263",
+                "description": "Atherosclerosis of Arteries of the Extremities with Ulceration or Gangrene",
+                "title": "HCC Score",
+                "value": 0.696
+            },
+            {
+                "variable": "DIABETES_HF_V28",
+                "description": "Diabetes*Heart Failure",
+                "title": "Diseases Interactions",
+                "value": 0.209
+            }
+        ],
+        "hcc_counts": [
+            {
+                "variable": "D5",
+                "description": "5 payment HCCs",
+                "title": "Payment HCC Counts Factor",
+                "value": 0.0
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 1.224
+            },
+            {
+                "variable": "CAPTURED_HCCS",
+                "title": "Captured CCs",
+                "value": "37, 155, 211, 226, 227, 263"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "37, 155, 211, 226, 263"
+            },
+            {
+                "variable": "DISEASE_RELATIVE_FACTOR",
+                "title": "Disease Relative Factor",
+                "value": 3.171
+            },
+            {
+                "variable": "HCC_COUNTS",
+                "title": "HCC Counts",
+                "value": 5
+            },
+            {
+                "variable": "HCC_COUNT_FACTOR",
+                "title": "HCC Count Factor",
+                "value": 0.0
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 4.395
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 4.073
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 3.833
+            }
+        ]
+    },
+    "MBR003INSD": {
+        "demographics": [
+            {
+                "variable": "M70_74",
+                "description": "Male 70-74",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 1.224
+            },
+            {
+                "variable": "ORIGDIS",
+                "description": "Originally Disabled",
+                "title": "Demographic Add-on Factor",
+                "value": 0.0
+            },
+            {
+                "variable": "LTIMCAID",
+                "description": "LTI Medicaid months",
+                "title": "Demographic Add-on Factor",
+                "value": 0.13
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HCC37",
+                "description": "Diabetes with Chronic Complications",
+                "title": "HCC Score",
+                "value": 0.28
+            },
+            {
+                "variable": "HCC155",
+                "description": "Major Depression, Moderate or Severe, without Psychosis",
+                "title": "HCC Score",
+                "value": 0.199
+            },
+            {
+                "variable": "HCC211",
+                "description": "Respirator Dependence/Tracheostomy Status/Complications",
+                "title": "HCC Score",
+                "value": 1.57
+            },
+            {
+                "variable": "HCC226",
+                "description": "Heart Failure, Except End Stage and Acute",
+                "title": "HCC Score",
+                "value": 0.217
+            },
+            {
+                "variable": "HCC263",
+                "description": "Atherosclerosis of Arteries of the Extremities with Ulceration or Gangrene",
+                "title": "HCC Score",
+                "value": 0.696
+            },
+            {
+                "variable": "DIABETES_HF_V28",
+                "description": "Diabetes*Heart Failure",
+                "title": "Diseases Interactions",
+                "value": 0.209
+            }
+        ],
+        "hcc_counts": [
+            {
+                "variable": "D5",
+                "description": "5 payment HCCs",
+                "title": "Payment HCC Counts Factor",
+                "value": 0.0
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 1.354
+            },
+            {
+                "variable": "CAPTURED_HCCS",
+                "title": "Captured CCs",
+                "value": "37, 155, 211, 226, 227, 263"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "37, 155, 211, 226, 263"
+            },
+            {
+                "variable": "DISEASE_RELATIVE_FACTOR",
+                "title": "Disease Relative Factor",
+                "value": 3.171
+            },
+            {
+                "variable": "HCC_COUNTS",
+                "title": "HCC Counts",
+                "value": 5
+            },
+            {
+                "variable": "HCC_COUNT_FACTOR",
+                "title": "HCC Count Factor",
+                "value": 0.0
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 4.525
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 4.194
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 3.947
+            }
+        ]
+    },
+    "MBR004": {
+        "demographics": [
+            {
+                "variable": "NMCAID_NORIGDIS_NEM66",
+                "description": "Baseline \u2013 Neither Medicaid nor Originally Disabled Male 66",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 0.576
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 0.576
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 0.576
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 0.534
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 0.502
+            }
+        ]
+    },
+    "MBR004A": {
+        "demographics": [
+            {
+                "variable": "NMCAID_ORIGDIS_NEM66",
+                "description": "Originally Disabled Only \u2013 Not Medicaid Male 66",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 1.155
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 1.155
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 1.155
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 1.07
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 1.007
+            }
+        ]
+    },
+    "MBR004B": {
+        "demographics": [
+            {
+                "variable": "MCAID_NORIGDIS_NEM66",
+                "description": "Medicaid Only \u2013 Not Originally Disabled Male 66",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 1.234
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 1.234
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 1.234
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 1.144
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 1.077
+            }
+        ]
+    },
+    "MBR005": {
+        "demographics": [
+            {
+                "variable": "MCAID_ORIGDIS_NEM66",
+                "description": "Medicaid and Originally Disabled Male 66",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 1.959
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 1.959
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 1.959
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 1.816
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 1.709
+            }
+        ]
+    },
+    "MBR006": {
+        "demographics": [
+            {
+                "variable": "NMCAID_NORIGDIS_NEM66",
+                "description": "Baseline \u2013 Neither Medicaid nor Originally Disabled Male 66",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 0.944
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 0.944
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 0.944
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 0.875
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 0.823
+            }
+        ]
+    },
+    "MBR007": {
+        "demographics": [
+            {
+                "variable": "NMCAID_ORIGDIS_NEM66",
+                "description": "Originally Disabled Only \u2013 Not Medicaid Male 66",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 1.659
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 1.659
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 1.659
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 1.538
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 1.447
+            }
+        ]
+    },
+    "MBR008": {
+        "demographics": [
+            {
+                "variable": "MCAID_NORIGDIS_NEM66",
+                "description": "Medicaid Only \u2013 Not Originally Disabled Male 66",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 1.422
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 1.422
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 1.422
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 1.318
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 1.24
+            }
+        ]
+    },
+    "MBR009": {
+        "demographics": [
+            {
+                "variable": "MCAID_ORIGDIS_NEM66",
+                "description": "Medicaid and Originally Disabled Male 66",
+                "title": "Demographic Base (Age & Gender) Factor",
+                "value": 2.15
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "DEMOGRAPHIC_FACTOR",
+                "title": "Demographic Factor",
+                "value": 2.15
+            },
+            {
+                "variable": "RAW_RISK_SCORE",
+                "title": "Raw Risk Score",
+                "value": 2.15
+            },
+            {
+                "variable": "NORMALIZATION_FACTOR",
+                "title": "Normalization Factor for Payment Year 2027",
+                "value": 1.079
+            },
+            {
+                "variable": "NORMALIZED_RISK_SCORE",
+                "title": "Normalized Risk Score",
+                "value": 1.993
+            },
+            {
+                "variable": "PAYMENT_RISK_SCORE",
+                "title": "Payment Risk Score",
+                "value": 1.875
+            }
+        ]
+    }
+}

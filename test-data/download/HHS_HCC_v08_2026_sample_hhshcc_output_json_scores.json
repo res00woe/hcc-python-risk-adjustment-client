@@ -1,0 +1,642 @@
+{
+    "ADLT001": {
+        "demographics": [
+            {
+                "variable": "MAGE_LAST_40_44",
+                "title": "Age 40-44, Male",
+                "value": 0.277
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HHS_HCC002",
+                "title": "Septicemia, Sepsis, Systemic Inflammatory Response Syndrome/Shock",
+                "value": 8.766
+            },
+            {
+                "variable": "HHS_HCC035_2",
+                "title": "Chronic Liver Failure/End-Stage Liver Disorders",
+                "value": 2.216
+            },
+            {
+                "variable": "HHS_HCC045",
+                "title": "Intestinal Obstruction",
+                "value": 4.905
+            },
+            {
+                "variable": "HHS_HCC006",
+                "title": "Opportunistic Infections",
+                "value": 8.503
+            },
+            {
+                "variable": "HHS_HCC066",
+                "title": "Hemophilia",
+                "value": 73.946
+            },
+            {
+                "variable": "G09A",
+                "title": "Substance Use Disorders (Severe)",
+                "value": 1.499
+            },
+            {
+                "variable": "SEVERE",
+                "title": "Severe illness indicator",
+                "value": true
+            },
+            {
+                "variable": "SEVERE_HCC_COUNT6",
+                "title": "Severe illness, 6 HCCs",
+                "value": -3.156
+            }
+        ],
+        "rxcs": [],
+        "rxc_hccs": [],
+        "summaries": [
+            {
+                "variable": "CAPTURED_CCS",
+                "title": "Captured CCs",
+                "value": "002, 006, 035_2, 045, 066, 082"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "002, 006, 035_2, 045, 066, 082"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_GROUP",
+                "title": "Captured HCCs (after applying Grouped HCCs)",
+                "value": "002, 006, 035_2, 045, 066"
+            },
+            {
+                "variable": "CAPTURED_RXCS",
+                "title": "Captured RXCs",
+                "value": ""
+            },
+            {
+                "variable": "RAW_SCORE",
+                "title": "Raw Score - SCORE_ADULT_PLATINUM",
+                "value": 96.956
+            },
+            {
+                "variable": "CSR_VARIANT_FACTOR",
+                "title": "CSR Variant Factor",
+                "value": 1.0
+            },
+            {
+                "variable": "CSR_ADJUSTED_SCORE",
+                "title": "CSR Adjusted Score - CSR_ADJUSTED_SCORE_ADULT_PLATINUM",
+                "value": 96.956
+            }
+        ]
+    },
+    "ADLT002": {
+        "demographics": [
+            {
+                "variable": "MAGE_LAST_45_49",
+                "title": "Age 45-49, Male",
+                "value": 0.171
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HHS_HCC001",
+                "title": "HIV/AIDS",
+                "value": 0.054
+            },
+            {
+                "variable": "G01",
+                "title": "Diabetes",
+                "value": 0.142
+            },
+            {
+                "variable": "G09A",
+                "title": "Substance Use Disorders (Severe)",
+                "value": 1.281
+            },
+            {
+                "variable": "HCC_ED3",
+                "title": "Enrollment Duration 3 month, at least one HCC",
+                "value": 2.543
+            }
+        ],
+        "rxcs": [
+            {
+                "variable": "RXC_01",
+                "title": "Anti-HIV Agents",
+                "value": 4.309
+            },
+            {
+                "variable": "RXC_02",
+                "title": "Anti-Hepatitis C (HCV) Agents",
+                "value": 7.736
+            },
+            {
+                "variable": "RXC_06",
+                "title": "Insulin",
+                "value": 1.022
+            }
+        ],
+        "rxc_hccs": [
+            {
+                "variable": "RXC_01_X_HCC001",
+                "title": "RXC and HCC Interaction",
+                "value": 2.81
+            },
+            {
+                "variable": "RXC_06_X_HCC018_019_020_021",
+                "title": "RXC and HCC Interaction",
+                "value": 0.499
+            }
+        ],
+        "summaries": [
+            {
+                "variable": "CAPTURED_CCS",
+                "title": "Captured CCs",
+                "value": "001, 021, 082"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "001, 021, 082"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_GROUP",
+                "title": "Captured HCCs (after applying Grouped HCCs)",
+                "value": "001"
+            },
+            {
+                "variable": "CAPTURED_RXCS",
+                "title": "Captured RXCs",
+                "value": "01, 02, 06"
+            },
+            {
+                "variable": "RAW_SCORE",
+                "title": "Raw Score - SCORE_ADULT_SILVER",
+                "value": 20.567
+            },
+            {
+                "variable": "CSR_VARIANT_FACTOR",
+                "title": "CSR Variant Factor",
+                "value": 1.12
+            },
+            {
+                "variable": "CSR_ADJUSTED_SCORE",
+                "title": "CSR Adjusted Score - CSR_ADJUSTED_SCORE_ADULT_SILVER",
+                "value": 23.035
+            }
+        ]
+    },
+    "ADLT003": {
+        "demographics": [
+            {
+                "variable": "MAGE_LAST_21_24",
+                "title": "Age 21-24, Male",
+                "value": 0.062
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HHS_HCC088",
+                "title": "Major Depressive Disorder, Severe, and Bipolar Disorders",
+                "value": 0.632
+            },
+            {
+                "variable": "G15A",
+                "title": "Chronic Obstructive Pulmonary Disease & Asthma",
+                "value": 0.379
+            }
+        ],
+        "rxcs": [],
+        "rxc_hccs": [],
+        "summaries": [
+            {
+                "variable": "CAPTURED_CCS",
+                "title": "Captured CCs",
+                "value": "088, 161_2"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "088, 161_2"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_GROUP",
+                "title": "Captured HCCs (after applying Grouped HCCs)",
+                "value": "088"
+            },
+            {
+                "variable": "CAPTURED_RXCS",
+                "title": "Captured RXCs",
+                "value": ""
+            },
+            {
+                "variable": "RAW_SCORE",
+                "title": "Raw Score - SCORE_ADULT_BRONZE",
+                "value": 1.073
+            },
+            {
+                "variable": "CSR_VARIANT_FACTOR",
+                "title": "CSR Variant Factor",
+                "value": 1.0
+            },
+            {
+                "variable": "CSR_ADJUSTED_SCORE",
+                "title": "CSR Adjusted Score - CSR_ADJUSTED_SCORE_ADULT_BRONZE",
+                "value": 1.073
+            }
+        ]
+    },
+    "CHLD001": {
+        "demographics": [
+            {
+                "variable": "MAGE_LAST_5_9",
+                "title": "Age 5-9, Male",
+                "value": 0.1
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HHS_HCC159",
+                "title": "Cystic Fibrosis",
+                "value": 50.808
+            },
+            {
+                "variable": "HHS_HCC097",
+                "title": "Down Syndrome, Fragile X, Other Chromosomal Anomalies, and Congenital Malformation Syndromes",
+                "value": 0.692
+            }
+        ],
+        "rxcs": [],
+        "rxc_hccs": [],
+        "summaries": [
+            {
+                "variable": "CAPTURED_CCS",
+                "title": "Captured CCs",
+                "value": "097, 159, 161_1"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "097, 159"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_GROUP",
+                "title": "Captured HCCs (after applying Grouped HCCs)",
+                "value": "097, 159"
+            },
+            {
+                "variable": "CAPTURED_RXCS",
+                "title": "Captured RXCs",
+                "value": ""
+            },
+            {
+                "variable": "RAW_SCORE",
+                "title": "Raw Score - SCORE_CHILD_SILVER",
+                "value": 51.6
+            },
+            {
+                "variable": "CSR_VARIANT_FACTOR",
+                "title": "CSR Variant Factor",
+                "value": 1.12
+            },
+            {
+                "variable": "CSR_ADJUSTED_SCORE",
+                "title": "CSR Adjusted Score - CSR_ADJUSTED_SCORE_CHILD_SILVER",
+                "value": 57.792
+            }
+        ]
+    },
+    "CHLD002": {
+        "demographics": [
+            {
+                "variable": "FAGE_LAST_10_14",
+                "title": "Age 10-14, Female",
+                "value": 0.221
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HHS_HCC042",
+                "title": "Peritonitis/Gastrointestinal Perforation/Necrotizing Enterocolitis",
+                "value": 18.317
+            },
+            {
+                "variable": "HHS_HCC088",
+                "title": "Major Depressive Disorder, Severe, and Bipolar Disorders",
+                "value": 2.588
+            },
+            {
+                "variable": "G06A",
+                "title": "Bone Marrow Failure & Aplastic Anemia",
+                "value": 12.776
+            },
+            {
+                "variable": "SEVERE",
+                "title": "Severe illness indicator",
+                "value": true
+            },
+            {
+                "variable": "SEVERE_HCC_COUNT3",
+                "title": "Severe illness, 3 HCCs",
+                "value": -10.55
+            }
+        ],
+        "rxcs": [],
+        "rxc_hccs": [],
+        "summaries": [
+            {
+                "variable": "CAPTURED_CCS",
+                "title": "Captured CCs",
+                "value": "042, 067, 088"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "042, 067, 088"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_GROUP",
+                "title": "Captured HCCs (after applying Grouped HCCs)",
+                "value": "042, 088"
+            },
+            {
+                "variable": "CAPTURED_RXCS",
+                "title": "Captured RXCs",
+                "value": ""
+            },
+            {
+                "variable": "RAW_SCORE",
+                "title": "Raw Score - SCORE_CHILD_PLATINUM",
+                "value": 23.352
+            },
+            {
+                "variable": "CSR_VARIANT_FACTOR",
+                "title": "CSR Variant Factor",
+                "value": 1.0
+            },
+            {
+                "variable": "CSR_ADJUSTED_SCORE",
+                "title": "CSR Adjusted Score - CSR_ADJUSTED_SCORE_CHILD_PLATINUM",
+                "value": 23.352
+            }
+        ]
+    },
+    "CHLD003": {
+        "demographics": [
+            {
+                "variable": "MAGE_LAST_15_20",
+                "title": "Age 15-20, Male",
+                "value": 0.101
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "HHS_HCC163",
+                "title": "Aspiration and Specified Bacterial Pneumonias and Other Severe Lung Infections",
+                "value": 11.852
+            },
+            {
+                "variable": "HHS_HCC217",
+                "title": "Chronic Ulcer of Skin, Except Pressure",
+                "value": 2.04
+            },
+            {
+                "variable": "HHS_HCC023",
+                "title": "Protein-Calorie Malnutrition",
+                "value": 18.905
+            },
+            {
+                "variable": "HHS_HCC070",
+                "title": "Sickle Cell Anemia (Hb-SS) and Thalassemia Beta Zero",
+                "value": 2.993
+            },
+            {
+                "variable": "SEVERE",
+                "title": "Severe illness indicator",
+                "value": true
+            },
+            {
+                "variable": "SEVERE_HCC_COUNT4",
+                "title": "Severe illness, 4 HCCs",
+                "value": -8.937
+            }
+        ],
+        "rxcs": [],
+        "rxc_hccs": [],
+        "summaries": [
+            {
+                "variable": "CAPTURED_CCS",
+                "title": "Captured CCs",
+                "value": "023, 070, 163, 217"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "023, 070, 163, 217"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_GROUP",
+                "title": "Captured HCCs (after applying Grouped HCCs)",
+                "value": "023, 070, 163, 217"
+            },
+            {
+                "variable": "CAPTURED_RXCS",
+                "title": "Captured RXCs",
+                "value": ""
+            },
+            {
+                "variable": "RAW_SCORE",
+                "title": "Raw Score - SCORE_CHILD_BRONZE",
+                "value": 26.954
+            },
+            {
+                "variable": "CSR_VARIANT_FACTOR",
+                "title": "CSR Variant Factor",
+                "value": 1.0
+            },
+            {
+                "variable": "CSR_ADJUSTED_SCORE",
+                "title": "CSR Adjusted Score - CSR_ADJUSTED_SCORE_CHILD_BRONZE",
+                "value": 26.954
+            }
+        ]
+    },
+    "INFT001": {
+        "demographics": [],
+        "diseases": [
+            {
+                "variable": "IHCC_SEVERITY4",
+                "title": "Infant HCC Severity",
+                "value": true
+            },
+            {
+                "variable": "AGE1_X_SEVERITY4",
+                "title": "Age1 * Severity Level 4",
+                "value": 12.321
+            }
+        ],
+        "rxcs": [],
+        "rxc_hccs": [],
+        "summaries": [
+            {
+                "variable": "CAPTURED_CCS",
+                "title": "Captured CCs",
+                "value": "009, 010, 097, 122"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "009, 097, 122"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_GROUP",
+                "title": "Captured HCCs (after applying Grouped HCCs)",
+                "value": "009, 097, 122"
+            },
+            {
+                "variable": "CAPTURED_RXCS",
+                "title": "Captured RXCs",
+                "value": ""
+            },
+            {
+                "variable": "RAW_SCORE",
+                "title": "Raw Score - SCORE_INFANT_PLATINUM",
+                "value": 12.321
+            },
+            {
+                "variable": "CSR_VARIANT_FACTOR",
+                "title": "CSR Variant Factor",
+                "value": 1.0
+            },
+            {
+                "variable": "CSR_ADJUSTED_SCORE",
+                "title": "CSR Adjusted Score - CSR_ADJUSTED_SCORE_INFANT_PLATINUM",
+                "value": 12.321
+            }
+        ]
+    },
+    "INFT002": {
+        "demographics": [
+            {
+                "variable": "AGE0_MALE",
+                "title": "Age 0, Male",
+                "value": 0.541
+            }
+        ],
+        "diseases": [
+            {
+                "variable": "IHCC_PREMATURE_MULTIPLES",
+                "title": "Infant HCC Severity",
+                "value": true
+            },
+            {
+                "variable": "IHCC_SEVERITY4",
+                "title": "Infant HCC Severity",
+                "value": true
+            },
+            {
+                "variable": "PREMATURE_MULTIPLES_X_SEVERITY4",
+                "title": "Premature/Multiples * Severity Level 4",
+                "value": 27.114
+            }
+        ],
+        "rxcs": [],
+        "rxc_hccs": [],
+        "summaries": [
+            {
+                "variable": "CAPTURED_CCS",
+                "title": "Captured CCs",
+                "value": "082, 127, 247"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "082, 127, 247"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_GROUP",
+                "title": "Captured HCCs (after applying Grouped HCCs)",
+                "value": "082, 127, 247"
+            },
+            {
+                "variable": "CAPTURED_RXCS",
+                "title": "Captured RXCs",
+                "value": ""
+            },
+            {
+                "variable": "RAW_SCORE",
+                "title": "Raw Score - SCORE_INFANT_SILVER",
+                "value": 27.655
+            },
+            {
+                "variable": "CSR_VARIANT_FACTOR",
+                "title": "CSR Variant Factor",
+                "value": 1.12
+            },
+            {
+                "variable": "CSR_ADJUSTED_SCORE",
+                "title": "CSR Adjusted Score - CSR_ADJUSTED_SCORE_INFANT_SILVER",
+                "value": 30.974
+            }
+        ]
+    },
+    "INFT003": {
+        "demographics": [],
+        "diseases": [
+            {
+                "variable": "IHCC_TERM",
+                "title": "Infant HCC Severity",
+                "value": true
+            },
+            {
+                "variable": "IHCC_SEVERITY4",
+                "title": "Infant HCC Severity",
+                "value": true
+            },
+            {
+                "variable": "TERM_X_SEVERITY4",
+                "title": "Term * Severity Level 4",
+                "value": 15.543
+            }
+        ],
+        "rxcs": [],
+        "rxc_hccs": [],
+        "summaries": [
+            {
+                "variable": "CAPTURED_CCS",
+                "title": "Captured CCs",
+                "value": "035_1, 249"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_HIER",
+                "title": "Captured HCCs (after applying HCC Hierarchies)",
+                "value": "035_1, 249"
+            },
+            {
+                "variable": "CAPTURED_HCCS_AFTER_GROUP",
+                "title": "Captured HCCs (after applying Grouped HCCs)",
+                "value": "035_1, 249"
+            },
+            {
+                "variable": "CAPTURED_RXCS",
+                "title": "Captured RXCs",
+                "value": ""
+            },
+            {
+                "variable": "RAW_SCORE",
+                "title": "Raw Score - SCORE_INFANT_GOLD",
+                "value": 15.543
+            },
+            {
+                "variable": "CSR_VARIANT_FACTOR",
+                "title": "CSR Variant Factor",
+                "value": 1.0
+            },
+            {
+                "variable": "CSR_ADJUSTED_SCORE",
+                "title": "CSR Adjusted Score - CSR_ADJUSTED_SCORE_INFANT_GOLD",
+                "value": 15.543
+            }
+        ]
+    }
+}
